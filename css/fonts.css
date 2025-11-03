@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Allura";
+  src: url("../fonts/Allura-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Montserrat";
+  src: url("../fonts/Montserrat-Bold.ttf") format("truetype");
+  font-weight: 600;
+}/*# sourceMappingURL=fonts.css.map */

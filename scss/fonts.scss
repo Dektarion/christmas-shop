@@ -1,0 +1,105 @@
+@mixin h1 {
+  font: {
+    size: 32px;
+  }
+  line-height: 152%;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@mixin h2 {
+  font: {
+    size: 24px;
+  }
+  line-height: 152%;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@mixin h3 {
+  font: {
+    size: 16px;
+  }
+  line-height: 152%;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@mixin h4 {
+  font: {
+    size: 12px;
+  }
+  line-height: 130%;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+@mixin paragraph {
+  font: {
+    size: 16px;
+  }
+  line-height: 148%;
+}
+
+@mixin actionLarge {
+  font: {
+    size: 24px;
+  }
+  line-height: 152%;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+@mixin actionSmall {
+  font: {
+    size: 12px;
+  }
+  letter-spacing: 0.05em;
+  line-height: 130%;
+  text-transform: uppercase;
+}
+
+@mixin sliderText {
+  font: {
+    size: 80px;
+  }
+  text-transform: uppercase;
+}
+
+@mixin caption {
+  font: {
+    size: 24px;
+  }
+  line-height: 100%;
+  letter-spacing: 0.05em;
+}
+
+@mixin montserratRegular($font-family, $font-file, $font-weight) {
+  @font-face {
+    font-family: $font-family;
+    src: url($font-file+'.ttf') format('truetype');
+    font-weight: $font-weight;
+  }
+}
+
+@mixin alluraRegular($font-family, $font-file, $font-weight) {
+  @font-face {
+    font-family: $font-family;
+    src: url($font-file+'.ttf') format('truetype');
+    font-weight: $font-weight;
+  }
+}
+
+@mixin montserratBold($font-family, $font-file, $font-weight) {
+  @font-face {
+    font-family: $font-family;
+    src: url($font-file+'.ttf') format('truetype');
+    font-weight: $font-weight;
+  }
+}
+
+@include alluraRegular('Allura', '../fonts/Allura-Regular', 400);
+@include montserratRegular('Montserrat', '../fonts/Montserrat-Regular', 400);
+@include montserratBold('Montserrat', '../fonts/Montserrat-Bold', 600);
+
+
